@@ -6,7 +6,7 @@ I am a Cybersecurity Bachelor student based in Belgium. I am passionate about em
 
 In my academic curriculum, I am currently developing skills in programming languages like PHP, JavaScript, and Python, as well as managing operating systems such as Linux and Windows Server.
 
-Check my [Website](https://https://antoinepolo.github.io/makerhub-website/index.html)
+Check out my [Website](https://antoinepolo.github.io/makerhub-website/index.html) or find me online:
 
 <div align="left">
   <a href="https://www.youtube.com/@antoinepolo5138" target="_blank"><img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="35" alt="youtube" /></a>
