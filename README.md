@@ -1,19 +1,19 @@
 # 👋 Hi, I'm Antoine
 
-**`Cybersecurity Bachelor Student`**
+**`Cybersecurity Bachelor Student · Application Security & Embedded Systems`**
 
-I am a Cybersecurity Bachelor student based in Belgium. I am passionate about embedded systems and electronics, with a strong focus on developing low-level libraries for various AVR chips (such as ATtiny and ATmega).
+I am a Cybersecurity Bachelor student based in Belgium, specializing in application security and embedded systems. I am passionate about electronics, with a strong focus on developing low-level libraries for various AVR chips (such as ATtiny and ATmega).
 
 In my academic curriculum, I am currently developing skills in programming languages like PHP, JavaScript, and Python, as well as managing operating systems such as Linux and Windows Server.
 
 Check out my [Website](https://antoinepolo.github.io/makerhub-website/index.html) or find me online:
 
 <div align="left">
-  <a href="https://www.youtube.com/@antoinepolo5138" target="_blank"><img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="35" alt="youtube" /></a>
-  <a href="https://www.instagram.com/antoine_polo_/" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="35" alt="instagram" /></a>
-  <a href="https://discord.com/users/673273582033436735" target="_blank"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&style=for-the-badge" height="35" alt="discord" /></a>
-  <a href="https://www.linkedin.com/in/antoine-polo/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="linkedin" /></a>
-  <a href="https://play.picoctf.org/users/AntoinePolo" target="_blank"><img src="https://img.shields.io/badge/picoCTF-1F57B3?style=for-the-badge&logo=picoctf&logoColor=white" height="35" alt="picoCTF" /></a>
+  <a href="https://www.youtube.com/@antoinepolo5138" target="_blank"><img src="assets/badges/social-youtube.svg" height="35" alt="youtube" /></a>
+  <a href="https://www.instagram.com/antoine_polo_/" target="_blank"><img src="assets/badges/social-instagram.svg" height="35" alt="instagram" /></a>
+  <a href="https://discord.com/users/673273582033436735" target="_blank"><img src="assets/badges/social-discord.svg" height="35" alt="discord" /></a>
+  <a href="https://www.linkedin.com/in/antoine-polo/" target="_blank"><img src="assets/badges/social-linkedin.svg" height="35" alt="linkedin" /></a>
+  <a href="https://play.picoctf.org/users/AntoinePolo" target="_blank"><img src="assets/badges/social-picoctf.svg" height="35" alt="picoCTF" /></a>
 </div>
 
 ---
