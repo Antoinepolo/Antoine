@@ -45,13 +45,13 @@ Check out my [Website](https://antoinepolo.github.io/makerhub-website/index.html
 </div>
 
 ### 🛠 Current Projects
-* [**AVR Programming**](https://github.com/Antoinepolo/AVR-Bare-Metal) <sub>![C](https://img.shields.io/badge/Language-C-blue) ![AVR](https://img.shields.io/badge/MCU-AVR-orange)</sub>
-  * Highly optimized, bare-metal C libraries for ATtiny and ATmega microcontrollers.
-  * Focused on direct register manipulation and minimal memory footprint.
-  * Projects and code examples.
+* [**ATmega328P HAL**](https://github.com/Antoinepolo/atmega328p-hal) <sub>![C](assets/badges/language-c.svg) ![MCU](assets/badges/mcu-atmega328p.svg) ![HAL](assets/badges/type-hal.svg)</sub>
+  * Lightweight, register-level hardware abstraction layer for the ATmega328P, written in plain C.
+  * Zero-overhead inline functions, no Arduino core, one module per peripheral.
+  * Documented with Doxygen, with tested examples for each module.
 
 ### 🌍 Maker Hub
-* [**Arduino Documentation & Electronics Engineering**](https://github.com/Antoinepolo/makerhub-docs/tree/main) <sub>![Website](https://img.shields.io/badge/Website-GitHub-lightgrey) ![Arduino](https://img.shields.io/badge/Platform-Arduino-blue) ![Electronic](https://img.shields.io/badge/Field-Electronic-green)</sub>
+* [**Arduino Documentation & Electronics Engineering**](https://github.com/Antoinepolo/makerhub-docs/tree/main) <sub>![Website](assets/badges/website-github.svg) ![Arduino](assets/badges/platform-arduino.svg) ![Electronic](assets/badges/field-electronic.svg)</sub>
   * Tutorials on how to program Arduino, from basics to 32-bit boards
   * Libraries for components to make programming easy
   * Developing new libraries for components when they don't already exist
